@@ -36,7 +36,7 @@ Tiga eksperimen memakai split, arsitektur, dan prosedur pelatihan yang sama; yan
 
 Sebagai uji perilaku model terhadap foto dari sumber lain, sembilan citra daun tomat dari
 [PlantVillage](https://github.com/spMohanty/PlantVillage-Dataset) (tiga per kelas) diunggah ke website demo.
-Citra ini **tidak dipakai** untuk pelatihan, validasi, maupun evaluasi; seluruh metrik di atas tetap berasal
+Citra ini tidak dipakai untuk pelatihan, validasi, maupun evaluasi; seluruh metrik di atas tetap berasal
 dari data uji PlantDoc.
 
 | Mode | E1 benar | E2 benar | E3 benar |
