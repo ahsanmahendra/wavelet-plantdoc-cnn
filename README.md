@@ -32,6 +32,26 @@ Tiga eksperimen memakai split, arsitektur, dan prosedur pelatihan yang sama; yan
 - Sumber: https://github.com/spMohanty/PlantVillage-Dataset (`raw/color`)
 - 7 citra (3 Late blight, 2 Septoria leaf spot, 2 Bacterial spot), hanya dipakai sebagai masukan pada website demo untuk melihat perilaku model terhadap foto dari sumber berbeda. Tidak dipakai untuk melatih, memvalidasi, maupun mengevaluasi model.
 
+## Uji Tambahan PlantVillage
+
+Sebagai uji perilaku model terhadap foto dari sumber lain, sembilan citra daun tomat dari
+[PlantVillage](https://github.com/spMohanty/PlantVillage-Dataset) (tiga per kelas) diunggah ke website demo.
+Citra ini **tidak dipakai** untuk pelatihan, validasi, maupun evaluasi; seluruh metrik di atas tetap berasal
+dari data uji PlantDoc.
+
+| Mode | E1 benar | E2 benar | E3 benar |
+|---|---|---|---|
+| Model utama (seed 0) | 5/9 | 6/9 | 3/9 |
+| Rerata 3 seed | 6/9 | 6/9 | 3/9 |
+
+E3 memprediksi Late blight pada seluruh 9 citra, dan peringatan karakter foto muncul pada 8 dari 9 citra.
+Hal ini menunjukkan *domain shift*: model mempelajari karakteristik foto PlantDoc, bukan gejala penyakit secara umum.
+
+Rincian dan tangkapan layar: [uji_plantvillage/](uji_plantvillage/README.md)
+([Late blight](uji_plantvillage/late_blight/README.md) ·
+[Septoria leaf spot](uji_plantvillage/septoria_leaf_spot/README.md) ·
+[Bacterial spot](uji_plantvillage/bacterial_spot/README.md))
+
 ## Metode
 
 - **Praproses:** RGB, resize 128 × 128 (`cv2.INTER_AREA`), skala [0, 1]
