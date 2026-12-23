@@ -27,12 +27,10 @@ Tiga eksperimen memakai split, arsitektur, dan prosedur pelatihan yang sama; yan
 - Split stratified 70/15/15 (seed 42): 247 latih, 53 validasi, 54 uji. Daftar lengkapnya ada di [`hasil/daftar_split.csv`](hasil/daftar_split.csv).
 - Dataset tidak disertakan di repo ini karena ukurannya besar; notebook meng-*clone* repositori aslinya secara otomatis.
 
-### Uji tambahan di luar dataset: PlantVillage
+## Uji tambahan di luar dataset: PlantVillage
 
 - Sumber: https://github.com/spMohanty/PlantVillage-Dataset (`raw/color`)
 - 7 citra (3 Late blight, 2 Septoria leaf spot, 2 Bacterial spot), hanya dipakai sebagai masukan pada website demo untuk melihat perilaku model terhadap foto dari sumber berbeda. Tidak dipakai untuk melatih, memvalidasi, maupun mengevaluasi model.
-
-## Uji Tambahan PlantVillage
 
 Sebagai uji perilaku model terhadap foto dari sumber lain, sembilan citra daun tomat dari
 [PlantVillage](https://github.com/spMohanty/PlantVillage-Dataset) (tiga per kelas) diunggah ke website demo.
