@@ -63,7 +63,7 @@ mempelajari karakteristik foto PlantDoc, bukan gejala penyakit secara umum.
 ```
 README.md
 notebook/
-  Kelompok2P1_Wavelet_PlantDoc.ipynb   notebook utama (EDA, DWT, pelatihan, evaluasi, ekspor model)
+  Kelompok2_P1_Wavelet_PlantDoc.ipynb   notebook utama (EDA, DWT, pelatihan, evaluasi, ekspor model)
 hasil/
   daftar_split.csv                         daftar citra latih/validasi/uji
   hasil_eksperimen.json                    seluruh metrik hasil eksperimen
@@ -77,7 +77,7 @@ web/
 
 ### Notebook (Google Colab)
 
-1. Buka `notebook/Kelompok2P1_Wavelet_PlantDoc.ipynb` di Google Colab (runtime CPU sudah cukup).
+1. Buka `notebook/Kelompok2_P1_Wavelet_PlantDoc.ipynb` di Google Colab (runtime CPU sudah cukup).
 2. Pilih Runtime → Run all dan izinkan akses Google Drive. Folder `hasil/` disimpan di `MyDrive/Proyek7/hasil`.
 3. Pelatihan 9 model memakan waktu ±1,5 jam. Jika sesi terputus, jalankan Run all lagi; model yang sudah selesai dimuat dari cache.
 4. Sel terakhir mengekspor model ke `hasil/model_web/` untuk website.
