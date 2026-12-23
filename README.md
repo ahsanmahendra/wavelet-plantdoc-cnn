@@ -72,7 +72,7 @@ Rincian dan tangkapan layar: [uji_plantvillage/](uji_plantvillage/README.md)
 E3 sedikit lebih baik dan lebih seimbang antar kelas, tetapi selisih antar-eksperimen **belum signifikan secara statistik**
 pada 54 citra uji. Analisis lengkap ada di laporan.
 
-Uji tambahan PlantVillage (7 citra): pada foto dari sumber berbeda, model cenderung memberi prediksi yang sama
+Uji tambahan PlantVillage (9 citra): pada foto dari sumber berbeda, model cenderung memberi prediksi yang sama
 apa pun penyakitnya (E3 selalu Late blight, E1 seed 0 condong ke Septoria). Ini menunjukkan *domain shift*: model
 mempelajari karakteristik foto PlantDoc, bukan gejala penyakit secara umum.
 
