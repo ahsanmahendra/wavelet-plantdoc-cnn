@@ -2,7 +2,7 @@
 
 Uji ini melihat perilaku model terhadap foto dari dataset lain. Sembilan citra daun tomat dari PlantVillage
 (https://github.com/spMohanty/PlantVillage-Dataset, folder `raw/color`), tiga per kelas, diunggah ke website demo
-(https://huggingface.co/spaces/sansan007/wavelet-plantdoc). Citra ini **tidak dipakai** untuk melatih, memvalidasi,
+(https://huggingface.co/spaces/sansan007/wavelet-plantdoc). Citra ini tidak dipakai untuk melatih, memvalidasi,
 maupun mengevaluasi model; seluruh metrik di laporan tetap berasal dari data uji PlantDoc.
 
 Foto PlantVillage diambil di laboratorium (satu daun, latar polos, 256 × 256 piksel), berbeda dari foto PlantDoc
