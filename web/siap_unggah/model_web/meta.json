@@ -1,0 +1,177 @@
+{
+ "kelas": [
+  "Septoria leaf spot",
+  "Bacterial spot",
+  "Late blight"
+ ],
+ "ukuran_citra": 128,
+ "resize": "cv2.INTER_AREA, rasio aspek tidak dipertahankan",
+ "skala": "piksel/255",
+ "eksperimen": {
+  "E1": "citra RGB asli",
+  "E2": "rekonstruksi LL (LH=HL=HH=0)",
+  "E3": "rekonstruksi detail LH+HL+HH (LL=0)"
+ },
+ "normalisasi": {
+  "E1": {
+   "mean": [
+    0.43115830421447754,
+    0.509253203868866,
+    0.3461642265319824
+   ],
+   "std": [
+    0.23964528739452362,
+    0.23391571640968323,
+    0.24656015634536743
+   ]
+  },
+  "E2": {
+   "mean": [
+    0.43108931183815,
+    0.5092512369155884,
+    0.34583231806755066
+   ],
+   "std": [
+    0.23373930156230927,
+    0.22805379331111908,
+    0.24153509736061096
+   ]
+  },
+  "E3": {
+   "mean": [
+    -8.326295382332649e-12,
+    -5.3797001575706105e-12,
+    -1.4037907988817544e-11
+   ],
+   "std": [
+    0.05446818470954895,
+    0.054077569395303726,
+    0.05248337984085083
+   ]
+  }
+ },
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "seed_utama": 0,
+ "lebar_kanal": [
+  16,
+  32,
+  64,
+  64
+ ],
+ "p_dropout": 0.3,
+ "energi_relatif_dataset": {
+  "Semua kelas": [
+   98.61380004882812,
+   0.5821999907493591,
+   0.6607999801635742,
+   0.14319999516010284
+  ],
+  "Septoria leaf spot": [
+   98.53810119628906,
+   0.6033999919891357,
+   0.7026000022888184,
+   0.1559000015258789
+  ],
+  "Bacterial spot": [
+   98.6239013671875,
+   0.5788999795913696,
+   0.6610999703407288,
+   0.13619999587535858
+  ],
+  "Late blight": [
+   98.70429992675781,
+   0.5573999881744385,
+   0.6050999760627747,
+   0.1331000030040741
+  ]
+ },
+ "energi_detail_persen_persentil": {
+  "p5": 0.39119449257850647,
+  "p50": 1.1081963777542114,
+  "p95": 3.20696759223938
+ },
+ "fraksi_hijau_persentil": {
+  "ambang_exg": 0.05,
+  "p1": 0.1300579833984375,
+  "p50": 0.81573486328125
+ },
+ "porsi_hh_detail_persentil": {
+  "p50": 0.09950033575296402,
+  "p99": 0.1578647345304489
+ },
+ "performa_uji": {
+  "E1": {
+   "acc_seed0": 0.46296296296296297,
+   "f1_seed0": 0.3730823719894758,
+   "acc_mean": 0.5061728395061729,
+   "acc_sd": 0.038549370360483955,
+   "f1_mean": 0.45661113556151917,
+   "f1_sd": 0.07301106825993686,
+   "p_binom_vs_mayoritas": 0.24310906037283042
+  },
+  "E2": {
+   "acc_seed0": 0.46296296296296297,
+   "f1_seed0": 0.35602139406487227,
+   "acc_mean": 0.4753086419753087,
+   "acc_sd": 0.021383343303319473,
+   "f1_mean": 0.4120636977769685,
+   "f1_sd": 0.05197210760307519,
+   "p_binom_vs_mayoritas": 0.24310906037283042
+  },
+  "E3": {
+   "acc_seed0": 0.5740740740740741,
+   "f1_seed0": 0.5722943722943723,
+   "acc_mean": 0.5493827160493828,
+   "acc_sd": 0.02138334330331944,
+   "f1_mean": 0.5079790286139492,
+   "f1_sd": 0.07080969261461431,
+   "p_binom_vs_mayoritas": 0.009841210557987859
+  }
+ },
+ "baseline_mayoritas": 0.4074074074074074,
+ "n_uji": 54,
+ "n_latih": 247,
+ "contoh": [
+  {
+   "file": "uji_septoria_1.jpg",
+   "kelas": "Septoria leaf spot",
+   "sumber": "train/Tomato Septoria leaf spot/TomatoDisease_IMG_2744_2016Jul01_original.JPG?1472858324.jpg"
+  },
+  {
+   "file": "uji_septoria_2.jpg",
+   "kelas": "Septoria leaf spot",
+   "sumber": "train/Tomato Septoria leaf spot/confused-early-blight-septoria-zoom.jpg"
+  },
+  {
+   "file": "uji_bacterial_1.jpg",
+   "kelas": "Bacterial spot",
+   "sumber": "train/Tomato leaf bacterial spot/BacterialSpot07.jpg"
+  },
+  {
+   "file": "uji_bacterial_2.jpg",
+   "kelas": "Bacterial spot",
+   "sumber": "test/Tomato leaf bacterial spot/Tomato%2BBacterial%2BSpot%2Bon%2BLeaves.jpg"
+  },
+  {
+   "file": "uji_late_1.jpg",
+   "kelas": "Late blight",
+   "sumber": "train/Tomato leaf late blight/late-blight-tom-leaf.jpg"
+  },
+  {
+   "file": "uji_late_2.jpg",
+   "kelas": "Late blight",
+   "sumber": "train/Tomato leaf late blight/Late-blight-on-a-tomato-leaf.jpg"
+  }
+ ],
+ "sumber_data": {
+  "sumber": "https://github.com/pratikkayal/PlantDoc-Dataset",
+  "lisensi": "CC BY 4.0",
+  "commit": "5467f6012d78d1c446145d5f582da6096f852ae8",
+  "tanggal_commit": "2021-05-02",
+  "tanggal_akses": "2026-12-18"
+ }
+}
