@@ -30,7 +30,7 @@ Tiga eksperimen memakai split, arsitektur, dan prosedur pelatihan yang sama; yan
 ## Uji tambahan di luar dataset: PlantVillage
 
 - Sumber: https://github.com/spMohanty/PlantVillage-Dataset (`raw/color`)
-- 7 citra (3 Late blight, 3 Septoria leaf spot, 3 Bacterial spot), hanya dipakai sebagai masukan pada website demo untuk melihat perilaku model terhadap foto dari sumber berbeda. Tidak dipakai untuk melatih, memvalidasi, maupun mengevaluasi model.
+- 9 citra (3 Late blight, 3 Septoria leaf spot, 3 Bacterial spot), hanya dipakai sebagai masukan pada website demo untuk melihat perilaku model terhadap foto dari sumber berbeda. Tidak dipakai untuk melatih, memvalidasi, maupun mengevaluasi model.
 
 Sebagai uji perilaku model terhadap foto dari sumber lain, sembilan citra daun tomat dari
 [PlantVillage](https://github.com/spMohanty/PlantVillage-Dataset) (tiga per kelas) diunggah ke website demo.
