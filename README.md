@@ -123,13 +123,6 @@ telah diverifikasi sama dengan notebook pada seluruh 354 citra.
 - Model tidak dapat digeneralisasi ke foto dari sumber lain (lihat uji PlantVillage).
 - CNN diimplementasikan dengan NumPy (bukan TensorFlow/Keras atau PyTorch), sehingga pelatihan hanya di CPU.
 
-## Referensi
-
-- Singh, D., Jain, N., Jain, P., Kayal, P., Kumawat, S., & Batra, N. (2020). PlantDoc: A Dataset for Visual Plant Disease Detection. *Proceedings of the 7th ACM IKDD CoDS and 25th COMAD*, 249–253. https://doi.org/10.1145/3371158.3371196
-- Hughes, D. P., & Salathé, M. (2015). An open access repository of images on plant health to enable the development of mobile disease diagnostics. *arXiv:1511.08060*.
-- Mallat, S. G. (1989). A theory for multiresolution signal decomposition: the wavelet representation. *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 11(7), 674–693.
-- Gonzalez, R. C., & Woods, R. E. (2018). *Digital Image Processing* (4th ed.). Pearson.
-
 ## Lisensi Data
 
 Dataset PlantDoc dan PlantVillage berlisensi masing-masing dari penyusunnya (PlantDoc: CC BY 4.0). Repositori ini hanya
